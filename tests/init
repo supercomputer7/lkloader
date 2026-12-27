@@ -1,0 +1,15 @@
+#!/bin/busybox sh
+# PID 1 of the test initrd: reports to the serial console, then powers off.
+/bin/busybox mkdir -p /proc /sys
+/bin/busybox mount -t proc proc /proc
+/bin/busybox mount -t sysfs sys /sys
+echo "TEST kernel: $(/bin/busybox uname -rm)"
+echo "TEST cmdline: $(/bin/busybox cat /proc/cmdline)"
+# This file is in the second initrd, and big enough to show a bad copy.
+cd / && /bin/busybox sha256sum -c payload.sha256 | /bin/busybox sed 's/^/TEST /'
+echo "TEST fb: $(/bin/busybox cat /proc/fb)"
+for f in /sys/class/drm/card*/device/driver /sys/class/graphics/fb0/device/driver; do
+	[ -e "$f" ] && echo "TEST driver: $(/bin/busybox readlink "$f")"
+done
+echo "TEST done"
+/bin/busybox poweroff -f
