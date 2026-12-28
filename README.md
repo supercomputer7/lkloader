@@ -1,4 +1,4 @@
-# freedos-lkloader
+# lkloader
 
 **Boot a modern Linux kernel from the DOS prompt.**
 
