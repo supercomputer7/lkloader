@@ -1,4 +1,5 @@
 #!/bin/busybox sh
+# SPDX-License-Identifier: GPL-2.0-only
 # PID 1 of the test initrd: reports to the serial console, then powers off.
 /bin/busybox mkdir -p /proc /sys
 /bin/busybox mount -t proc proc /proc

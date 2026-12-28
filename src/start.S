@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0 */
+/* SPDX-License-Identifier: GPL-2.0-only */
 /*
  * .COM entry point, and the glue for calling DOS, the BIOS and the XMS driver.
  *

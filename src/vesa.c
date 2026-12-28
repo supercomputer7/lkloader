@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0
+// SPDX-License-Identifier: GPL-2.0-only
 /*
  * vga=: an optional VESA graphics mode with a linear framebuffer, which the
  * kernel's simpledrm, vesadrm or vesafb can draw a console on.

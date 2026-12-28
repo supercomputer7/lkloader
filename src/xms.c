@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0
+// SPDX-License-Identifier: GPL-2.0-only
 /*
  * Extended memory, through the XMS 3.0 driver (HIMEMX, JEMMEX, ...).
  *

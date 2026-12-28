@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-2.0
+# SPDX-License-Identifier: GPL-2.0-only
 # Needs only gcc and binutils that can produce 32-bit x86 code (gcc -m32).
 
 VERSION := 0.1

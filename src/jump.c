@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0
+// SPDX-License-Identifier: GPL-2.0-only
 /*
  * Leaving DOS. In real mode the CPU can be switched to protected mode
  * directly. Under a memory manager such as JEMM386 it is in virtual-8086

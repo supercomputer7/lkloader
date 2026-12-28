@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0
+// SPDX-License-Identifier: GPL-2.0-only
 #include "fkload.h"
 
 void *memcpy(void *dst, const void *src, size_t n)

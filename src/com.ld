@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-2.0-only */
 /* A DOS .COM file: one 64 KiB segment, loaded at offset 0x100. */
 OUTPUT_FORMAT("elf32-i386")
 OUTPUT_ARCH(i386)

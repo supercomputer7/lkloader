@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0 */
+/* SPDX-License-Identifier: GPL-2.0-only */
 /*
  * The way out of DOS: to 32-bit protected mode without paging, then to the
  * kernel's 32-bit entry point. See "32-bit Boot Protocol" in the kernel's

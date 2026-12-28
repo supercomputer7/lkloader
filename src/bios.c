@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0
+// SPDX-License-Identifier: GPL-2.0-only
 /*
  * What the kernel's own 16-bit setup code would ask the BIOS. FKLOAD skips
  * that code and enters the kernel in 32-bit mode, so it asks instead.

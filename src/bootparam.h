@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-2.0 */
+/* SPDX-License-Identifier: GPL-2.0-only */
 /*
  * The parts of struct boot_params ("zero page") that FKLOAD fills in.
  * Offsets are ABI: Documentation/arch/x86/zero-page.rst and boot.rst.
